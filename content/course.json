@@ -1,0 +1,17 @@
+{
+  "id": "fascia-foundations",
+  "version": 1,
+  "title": "The Human Movement Lab",
+  "description": "A guided introduction to connective tissue, movement and physical capacity.",
+  "chapterIds": [
+    "chapter-01"
+  ],
+  "learningLoop": [
+    "Understand",
+    "Visualise",
+    "Experiment",
+    "Practise",
+    "Demonstrate",
+    "Transfer"
+  ]
+}
