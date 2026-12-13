@@ -1,0 +1,15 @@
+{
+  "id": "session-first-connected-movement",
+  "version": 1,
+  "title": "Your First Connected Movement Session",
+  "objective": "Explore comfortable movement and practise basic control without forcing range.",
+  "estimatedMinutes": 9,
+  "safetyNote": "Work within a comfortable range. Stop for sharp pain, numbness, dizziness or unusual symptoms. Skip any movement that does not feel suitable.",
+  "segments": [
+    {"id":"seg-welcome","kind":"instruction","title":"Get comfortable","instructionText":"Stand or sit somewhere with enough room. Let your breathing settle. Today's movements are observations and practice, not tests.","durationSeconds":30,"completionRule":"timer"},
+    {"id":"seg-shoulder-reach","kind":"exercise","exercise":{"id":"exercise-comfortable-reach","name":"Comfortable overhead reach","purpose":"Notice how shoulders, arms and trunk coordinate.","setup":"Stand or sit tall with feet supported and arms relaxed.","instructions":["Slowly raise both arms only as far as comfortable.","Pause briefly without forcing range.","Lower with control."],"dose":"4 slow repetitions","cues":["Keep breathing.","Move smoothly.","A smaller range is fine."],"regression":"Raise one arm at a time or perform seated.","stopCriteria":["Sharp pain","Numbness","Dizziness","Unusual symptoms"],"equipment":"None"},"repetitions":4,"completionRule":"user-confirm"},
+    {"id":"seg-spinal-motion","kind":"exercise","exercise":{"id":"exercise-gentle-spinal-motion","name":"Gentle spinal motion","purpose":"Explore comfortable trunk movement with control.","setup":"Choose a comfortable seated or hands-and-knees position.","instructions":["Gently round the trunk within a comfortable range.","Return toward neutral.","If comfortable, gently extend without forcing the lower back."],"dose":"5 slow cycles","cues":["Move smoothly.","Keep range comfortable.","Avoid forcing end position."],"regression":"Use a smaller seated range.","stopCriteria":["Sharp pain","Numbness","Dizziness","Unusual symptoms"],"equipment":"Optional mat"},"repetitions":5,"completionRule":"user-confirm"},
+    {"id":"seg-hip-hinge","kind":"exercise","exercise":{"id":"exercise-supported-hip-hinge","name":"Supported hip hinge","purpose":"Practise moving through the hips with balance support.","setup":"Stand facing a stable chair or counter and hold lightly if needed.","instructions":["Soften the knees.","Send hips gently backward.","Return to standing with control."],"dose":"6 slow repetitions","cues":["Small controlled movement.","Use support as needed.","Do not chase depth."],"regression":"Practise smaller or seated hip hinge.","stopCriteria":["Sharp pain","Loss of balance","Dizziness","Unusual symptoms"],"equipment":"Stable chair or counter"},"repetitions":6,"completionRule":"user-confirm"},
+    {"id":"seg-close","kind":"reflection","title":"Notice, don't diagnose","instructionText":"Notice how the movements felt. You do not need to label a sensation or find a fault. Build awareness and practise comfortable, controlled movement.","durationSeconds":45,"completionRule":"user-confirm"}
+  ]
+}
