@@ -1,0 +1,51 @@
+{
+  "id": "lesson-connected-system",
+  "version": 1,
+  "title": "Your Body Is a Connected System",
+  "objective": "Build a useful introductory mental model of connective tissues and coordinated movement.",
+  "estimatedMinutes": 8,
+  "segments": [
+    {
+      "id": "welcome",
+      "kind": "narration",
+      "title": "Welcome to the Lab",
+      "narrationText": "Welcome to the Human Movement Lab. In this session, we'll build a simple picture of the connective tissues that help your body hold together, transmit force and move. You don't need to memorise anatomy. The goal is to leave with a more useful way to understand your body.",
+      "captionText": "Welcome to the Human Movement Lab. In this session, we'll build a simple picture of the connective tissues that help your body hold together, transmit force and move. You don't need to memorise anatomy. The goal is to leave with a more useful way to understand your body.",
+      "durationSeconds": 60
+    },
+    {
+      "id": "connective-tissue-basics",
+      "kind": "narration",
+      "title": "What is connective tissue?",
+      "narrationText": "Connective tissue is a broad family of tissues with different structures and jobs. It includes examples such as tendons, ligaments, cartilage and different forms of fascia. Fascia is often used to describe sheets and layers of connective tissue, but its exact boundaries and definitions vary across research and clinical traditions. It is more useful to think in terms of a diverse system than one magical wrapper.",
+      "captionText": "Connective tissue is a broad family of tissues with different structures and jobs. It includes examples such as tendons, ligaments, cartilage and different forms of fascia. Fascia is often used to describe sheets and layers of connective tissue, but its exact boundaries and definitions vary across research and clinical traditions. It is more useful to think in terms of a diverse system than one magical wrapper.",
+      "visualAsset": "/assets/connective-tissue-layers.svg",
+      "durationSeconds": 150
+    },
+    {
+      "id": "movement-coordination",
+      "kind": "narration",
+      "title": "Movement is coordinated",
+      "narrationText": "When you reach overhead, no single structure works alone. Your joints move, muscles produce and regulate force, your nervous system coordinates the action, and connective tissues help support and transmit load. The contribution of each part depends on the movement and the person.",
+      "captionText": "When you reach overhead, no single structure works alone. Your joints move, muscles produce and regulate force, your nervous system coordinates the action, and connective tissues help support and transmit load. The contribution of each part depends on the movement and the person.",
+      "visualAsset": "/assets/overhead-reach-sequence.svg",
+      "durationSeconds": 120
+    },
+    {
+      "id": "simple-observation",
+      "kind": "experiment",
+      "title": "Try a comfortable reach",
+      "narrationText": "If it feels comfortable, slowly raise both arms overhead and lower them. Repeat once. Notice what moves and what feels comfortable. This is an observation, not a test and not a diagnosis. There is no score to achieve. Stop if you experience pain, numbness, dizziness or unusual symptoms.",
+      "captionText": "If it feels comfortable, slowly raise both arms overhead and lower them. Repeat once. Notice what moves and what feels comfortable. This is an observation, not a test and not a diagnosis. There is no score to achieve. Stop if you experience pain, numbness, dizziness or unusual symptoms.",
+      "durationSeconds": 120
+    },
+    {
+      "id": "takeaway",
+      "kind": "reflection",
+      "title": "The useful takeaway",
+      "narrationText": "Your body is a coordinated system. Connective tissues matter, but they are one part of a larger movement system. In the Studio, we'll practise a few gentle movements and focus on comfort, control and curiosity.",
+      "captionText": "Your body is a coordinated system. Connective tissues matter, but they are one part of a larger movement system. In the Studio, we'll practise a few gentle movements and focus on comfort, control and curiosity.",
+      "durationSeconds": 60
+    }
+  ]
+}
