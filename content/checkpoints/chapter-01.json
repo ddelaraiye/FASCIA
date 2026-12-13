@@ -1,0 +1,48 @@
+{
+  "id": "checkpoint-movement-system",
+  "version": 1,
+  "title": "Check your understanding",
+  "retryAllowed": true,
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which statement best describes how the body produces movement?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "One connective-tissue sheet controls the entire movement."
+        },
+        {
+          "id": "b",
+          "text": "Several body systems coordinate to produce movement."
+        },
+        {
+          "id": "c",
+          "text": "Muscles work independently of the nervous system."
+        }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Movement involves coordinated contributions from the nervous system, muscles, joints and connective tissues."
+    },
+    {
+      "id": "q2",
+      "question": "Does a comfortable overhead reach diagnose the health of your fascia?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Yes, it reveals whether fascia is restricted."
+        },
+        {
+          "id": "b",
+          "text": "No, it is a simple observation, not a diagnosis."
+        },
+        {
+          "id": "c",
+          "text": "Yes, if you repeat it three times."
+        }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "A simple movement observation cannot diagnose tissue health or identify a specific cause of symptoms."
+    }
+  ]
+}
