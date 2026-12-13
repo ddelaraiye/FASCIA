@@ -1,0 +1,24 @@
+{
+  "id": "chapter-01",
+  "title": "Meet Your Connective-Tissue System",
+  "summary": "Build a clear introductory picture of connective tissues and how they contribute to movement.",
+  "estimatedMinutes": 20,
+  "outcomes": [
+    "Recognise that connective tissue includes several tissue types.",
+    "Understand that movement is coordinated across multiple body systems.",
+    "Distinguish movement observation from diagnosis."
+  ],
+  "lessonIds": [
+    "lesson-connected-system"
+  ],
+  "sessionIds": [
+    "session-first-connected-movement"
+  ],
+  "checkpointIds": [
+    "checkpoint-movement-system"
+  ],
+  "evidenceRefs": [
+    "fascia-definition-2025",
+    "foam-rolling-rom-2024"
+  ]
+}
